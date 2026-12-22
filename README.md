@@ -141,4 +141,4 @@ generated query text rather than the row count.
 
 ## License
 
-MIT © Dmitry Popov
+MIT. See [LICENSE](LICENSE).
